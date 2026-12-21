@@ -137,3 +137,9 @@ span.linenos.special { color: #e6edf3; background-color: #6e7681; padding-left: 
 .highlight .vi { color: #79C0FF } /* Name.Variable.Instance */
 .highlight .vm { color: #79C0FF } /* Name.Variable.Magic */
 .highlight .il { color: #A5D6FF } /* Literal.Number.Integer.Long */
+
+/* Collapsible notes (pymdownx.details) */
+details { background: #1d2a38; padding: 0 12px 12px; margin-bottom: 12px; }
+details > summary { cursor: pointer; background: #2f5d8a; color: #fff; font-weight: 700; margin: 0 -12px 12px; padding: 6px 12px; }
+details:not([open]) { padding-bottom: 0; }
+details:not([open]) > summary { margin-bottom: 0; }
