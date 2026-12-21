@@ -41,6 +41,7 @@ nav:
     - Terraform:
       - Automation/Terraform/encrypting-secrets-with-sops.md
   - Cloudflare:
+    - Cloudflare/about.md
     - Cloudflare/ddns-with-curl.md
   - Hardware:
     - Hardware/Memory/dimm-types.md

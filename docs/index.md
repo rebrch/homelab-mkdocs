@@ -14,11 +14,6 @@ New here? Start with:
 
 - **[Cloudflare](Cloudflare/ddns-with-curl.md)**: Put Cloudflare to work for your homelab: manage DNS and keep records pointed at a changing home IP, publish services without opening ports using [Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/), and lock them down with [Zero Trust Access](https://developers.cloudflare.com/cloudflare-one/policies/access/). Much of it works on the free plan.
 
-    ??? info "About the Cloudflare guides"
-        Any guides published by Cloudflare employees will be noted, and serve as personal documentation on how to achieve specific goals in the Cloudflare environment.
-
-        These guides will never be published with any Cloudflare protected IP or internal documentation of any kind. Any documentation found here is comprised from public documentation and will be linked.
-
 - **[Hardware](Hardware/Memory/dimm-types.md)**: Discover the essential components for your homelab: servers, networking equipment, storage devices, and power management. These guides help you select and set up the right hardware for your needs.
 
 - **Monitoring** *(coming soon)*: Gain insight into the health and performance of your homelab. Explore metrics, logs, alerting and dashboards with tools like [Prometheus](https://prometheus.io) and [Grafana](https://grafana.com).
