@@ -12,7 +12,7 @@ New here? Start with:
 
 - **[Automation & Orchestration](Automation/Docker/compose.md)**: Streamline your homelab with automation and orchestration tools like Ansible, Docker Compose and Terraform: simplify repetitive tasks, manage configuration, and deploy infrastructure as code.
 
-- **[Cloudflare](Cloudflare/ddns-with-curl.md)**: Put Cloudflare to work for your homelab: manage DNS and keep records pointed at a changing home IP, publish services without opening ports using [Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/), and lock them down with [Zero Trust Access](https://developers.cloudflare.com/cloudflare-one/policies/access/). Much of it works on the free plan.
+- **[Cloudflare](Cloudflare/dns/ddns-with-curl.md)**: Put Cloudflare to work for your homelab: manage DNS and keep records pointed at a changing home IP, publish services without opening ports using [Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/), and lock them down with [Zero Trust Access](https://developers.cloudflare.com/cloudflare-one/policies/access/). Much of it works on the free plan.
 
 - **[Hardware](Hardware/Memory/dimm-types.md)**: Discover the essential components for your homelab: servers, networking equipment, storage devices, and power management. These guides help you select and set up the right hardware for your needs.
 

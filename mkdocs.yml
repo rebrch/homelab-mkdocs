@@ -42,7 +42,12 @@ nav:
       - Automation/Terraform/encrypting-secrets-with-sops.md
   - Cloudflare:
     - Cloudflare/about.md
-    - Cloudflare/ddns-with-curl.md
+    - DNS:
+      - Cloudflare/dns/ddns-with-curl.md
+    - Workers + Pages:
+      - Coming soon: Cloudflare/workers-pages/index.md
+    - Zero Trust:
+      - Coming soon: Cloudflare/zero-trust/index.md
   - Hardware:
     - Memory:
       - Hardware/Memory/dimm-types.md
