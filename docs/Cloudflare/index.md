@@ -1,6 +1,6 @@
 # Cloudflare
 
-Here is a collection of Cloudflare-specific guides.
+Put Cloudflare to work for your homelab: manage DNS and keep records pointed at a changing home IP, publish services without opening ports using [Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/), and lock them down with [Zero Trust Access](https://developers.cloudflare.com/cloudflare-one/policies/access/). Much of it works on the free plan.
 
 !!! info
     As an employee of Cloudflare, these guides serve as my personal documentation on how to achieve specific goals in the Cloudflare environment.
