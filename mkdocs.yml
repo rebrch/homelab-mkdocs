@@ -1,7 +1,7 @@
 site_name: Homelab Guides
 site_url: https://docs.homelab.place/
-repo_url: https://github.com/rebrch/homelab-mkdocs
-repo_name: rebrch/homelab-mkdocs
+repo_url: https://github.com/HomelabCommunity/guides-mkdocs
+repo_name: HomelabCommunity/guides-mkdocs
 edit_uri: edit/main/docs/
 markdown_extensions:
   - attr_list
@@ -34,7 +34,6 @@ nav:
     - Welcome: index.md
     - community/community_info.md
     - community/contributing.md
-    - community/car_thing.md
     - community/culture_guide.md
   - Automation & Orchestration:
     - Automation/index.md
@@ -43,7 +42,7 @@ nav:
     - Terraform:
       - Automation/Terraform/encrypting-secrets-with-sops.md
   - Cloudflare:
-    - Cloudflare/Cloudflare Guides.md
+    - Cloudflare/index.md
     - Cloudflare/ddns-with-curl.md
   - Hardware:
     - Hardware/index.md
@@ -55,6 +54,9 @@ nav:
     - Networking/index.md
   - Security:
     - Security/index.md
+  - Projects:
+    - Projects/index.md
+    - Projects/car_thing.md
   - Storage:
     - Storage/index.md
   - Virtualization:

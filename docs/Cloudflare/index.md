@@ -1,4 +1,4 @@
-# Cloudflare Guides
+# Cloudflare
 
 Here is a collection of Cloudflare-specific guides.
 
@@ -7,3 +7,7 @@ Here is a collection of Cloudflare-specific guides.
 
 !!! warning
     These guides will never be published with any Cloudflare protected IP or internal documentation of any kind. Any documentation found here is comprised from public documentation and will be noted as such, if applicable.
+
+## Guides
+
+- [Setting Up Dynamic DNS with `curl` requests](ddns-with-curl.md): keep a DNS record pointed at your home IP with a Bash script and the Cloudflare API.
