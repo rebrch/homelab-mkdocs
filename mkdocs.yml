@@ -17,9 +17,6 @@ markdown_extensions:
       guess_lang: true
   - pymdownx.keys
   - pymdownx.mark
-  - pymdownx.snippets:
-      base_path: [includes]
-      check_paths: true
   - pymdownx.tabbed
   - pymdownx.tilde
   - pymdownx.superfences
@@ -115,9 +112,6 @@ plugins:
         # Recyclarr redirects
         #Recyclarr/recyclarr-configs.md: https://recyclarr.dev/wiki/guide-configs/
         #Recyclarr/recyclarr-configs-sqp.md: https://recyclarr.dev/wiki/sqp-configs/
-
-watch:
-  - includes
 
 # TEST 2026-12-20: built-in ReadTheDocs theme with a dark stylesheet.
 # The Material theme config is kept below, commented out, to switch back.
