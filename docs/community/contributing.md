@@ -9,10 +9,13 @@ We welcome any and all contributions to the Homelab Community guides.
 ## How to Contribute
 
 - All changes to this website are managed through GitHub pull requests, so you'll need a [GitHub account](https://github.com/) to contribute.
-- You can suggest an edit directly via the edit button (pencil icon) at the top right of each page.
+- You can suggest an edit to any page with the **Edit on HomelabCommunity/guides-mkdocs** link at the top right of the page.
 - To create a new page, you can use the [GitHub browser interface](https://github.com/HomelabCommunity/guides-mkdocs); the content is in `docs`.
-    - Please read about [the navigation](#navigation) before creating a new page.
-- If you want to clone the repository and work locally, this site is built with [MkDocs](https://www.mkdocs.org/) and [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/). You need Python 3.11 or newer (Cloudflare Pages builds the site with Python 3.13, set in `.python-version`):
+    - Please read about [the site layout](#site-layout) before creating a new page.
+
+## Working locally
+
+The site is built with [MkDocs](https://www.mkdocs.org/) using its built-in [ReadTheDocs theme](https://www.mkdocs.org/user-guide/choosing-your-theme/#readthedocs), with a dark stylesheet on top (`docs/css/rtd-dark.css`). You need Python 3.11 or newer; Cloudflare Pages builds the site with Python 3.13, set in `.python-version`.
 
 ```bash
 python3 -m venv .venv
@@ -22,18 +25,36 @@ python3 -m venv .venv
 
 `mkdocs serve` runs a local preview at <http://127.0.0.1:8000> that reloads as you edit. This is especially useful when you're working with changes that involve links or navigation. Before opening a pull request, run `.venv/bin/mkdocs build --strict`: it fails on warnings such as broken links. Pages missing from `nav` are only listed as `INFO`, so check that list too.
 
-### Navigation
+`requirements.txt` pins every package, so local builds match the live site. It includes `mkdocs-material` even though Material isn't the theme: the emoji settings in `mkdocs.yml` use its helpers. Leave it in unless you remove those settings too.
 
-- The navigation is defined in the `nav` section of `mkdocs.yml`. A new page doesn't appear in the menu until it's added there.
+## Site layout
+
+### Navigation follows folders
+
+- The sidebar is defined in the `nav` section of `mkdocs.yml`. A new page doesn't appear in the menu until it's added there.
     - [How to configure navigation](https://www.mkdocs.org/user-guide/writing-your-docs/#configure-pages-and-navigation)
-- Put pages in a folder for their topic under `docs/` (for example `docs/Automation/Docker/`) and images in `docs/img/`.
+- Groups in the sidebar mirror the folders under `docs/`. A page at `docs/<Section>/<group>/page.md` goes under a `<group>:` entry inside `<Section>:`. For example, `docs/Hardware/Memory/dimm-types.md` sits under **Hardware → Memory**, and `docs/Cloudflare/dns/ddns-with-curl.md` under **Cloudflare → DNS**. Labels can be friendlier than folder names (the `Automation/` folder is labelled "Automation & Orchestration").
+- Community is the one exception: its pages are picked by hand.
+- Sections are listed alphabetically after Community.
+- Images go in `docs/img/`. Link them with a path relative to your page, such as `../../img/name.png` from a page two folders deep.
 
-### Sections
+### Topics on the Welcome page
 
-Each top-level section except Community has an introduction page at `docs/<Section>/index.md` with the same layout: a title, a short description, and a `## Guides` list. Sections without guides show a shared "Coming soon" note, kept in `includes/coming-soon.md` and pulled in with:
+Sections don't have their own introduction pages. Instead, the [Welcome page](../index.md) has a **Topics** list with one short description per section, linked to its first guide. Sections without guides yet are listed as *coming soon*.
 
-```text
-;--8<-- "coming-soon.md"
+- **Adding a guide to an existing section:** put it in the right folder and add it to `nav`. If it's the section's first guide, link the section's Topics entry to it and drop the *coming soon* mark.
+- **Adding a new section:** create its folder, add it to `nav`, and add a Topics entry with a one-line description, in alphabetical order.
+- **A group with no guides yet:** give it a placeholder page labelled "Coming soon" in `nav`. Copy `docs/Cloudflare/zero-trust/index.md` and change the title and description.
+
+### Notes and warnings
+
+Use admonitions for callouts. The site styles `note`, `info`, `tip` and `warning`:
+
+```markdown
+!!! note
+    Indented text inside the note. `Code` works here too.
 ```
 
-When you add the first guide to a section, replace that line with a link to your guide. To add a new section, copy an existing `index.md` into a new folder and add the section to `nav` in `mkdocs.yml`; topic sections are listed alphabetically after Community.
+### Moving or renaming a page
+
+A page's URL comes from its path, so moving it breaks existing links. Add a line to `docs/_redirects` (old path, new path, `301`) so old links keep working. Copy one of the existing lines as a starting point.
