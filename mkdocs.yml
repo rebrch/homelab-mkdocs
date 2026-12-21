@@ -44,7 +44,8 @@ nav:
     - Cloudflare/about.md
     - Cloudflare/ddns-with-curl.md
   - Hardware:
-    - Hardware/Memory/dimm-types.md
+    - Memory:
+      - Hardware/Memory/dimm-types.md
 #    - Hardware/Raid Card Flashing.md
   - Projects:
     - Projects/car_thing.md
