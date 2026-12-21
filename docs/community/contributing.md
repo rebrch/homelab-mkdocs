@@ -12,7 +12,7 @@ We welcome any and all contributions to the Homelab Community guides.
 - You can suggest an edit directly via the edit button (pencil icon) at the top right of each page.
 - To create a new page, you can use the [GitHub browser interface](https://github.com/HomelabCommunity/guides-mkdocs); the content is in `docs`.
     - Please read about [the navigation](#navigation) before creating a new page.
-- If you want to clone the repository and work locally, this site is built with [MkDocs](https://www.mkdocs.org/) and [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/). You need Python 3 (Cloudflare Pages builds the site with Python 3.9):
+- If you want to clone the repository and work locally, this site is built with [MkDocs](https://www.mkdocs.org/) and [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/). You need Python 3.11 or newer (Cloudflare Pages builds the site with Python 3.13, set in `.python-version`):
 
 ```bash
 python3 -m venv .venv
