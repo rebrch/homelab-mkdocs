@@ -1,4 +1,8 @@
 site_name: Homelab Guides
+site_url: https://docs.homelab.place/
+repo_url: https://github.com/HomelabCommunity/guides-mkdocs
+repo_name: HomelabCommunity/guides-mkdocs
+edit_uri: edit/main/docs/
 markdown_extensions:
   - attr_list
   - admonition
@@ -13,7 +17,9 @@ markdown_extensions:
       guess_lang: true
   - pymdownx.keys
   - pymdownx.mark
-  - pymdownx.snippets
+  - pymdownx.snippets:
+      base_path: [includes]
+      check_paths: true
   - pymdownx.tabbed
   - pymdownx.tilde
   - pymdownx.superfences
@@ -24,19 +30,30 @@ markdown_extensions:
 #      toc_depth: 5
 
 nav:
-  - Welcome:
-    - index.md
   - Community:
+    - Welcome: index.md
     - community/community_info.md
     - community/contributing.md
-    - community/car_thing.md
     - community/culture_guide.md
+  - Automation & Orchestration:
+    - Docker:
+      - Automation/Docker/compose.md
+    - Terraform:
+      - Automation/Terraform/encrypting-secrets-with-sops.md
   - Cloudflare:
-    - Cloudflare/Cloudflare Guides.md
-    - Cloudflare/ddns-with-curl.md
-#  - Hardware:
+    - Cloudflare/about.md
+    - DNS:
+      - Cloudflare/dns/ddns-with-curl.md
+    - Workers + Pages:
+      - Coming soon: Cloudflare/workers-pages/index.md
+    - Zero Trust:
+      - Coming soon: Cloudflare/zero-trust/index.md
+  - Hardware:
+    - Memory:
+      - Hardware/Memory/dimm-types.md
 #    - Hardware/Raid Card Flashing.md
-
+  - Projects:
+    - Projects/car_thing.md
 
 plugins:
 #  - include-markdown:
@@ -99,34 +116,48 @@ plugins:
         #Recyclarr/recyclarr-configs.md: https://recyclarr.dev/wiki/guide-configs/
         #Recyclarr/recyclarr-configs-sqp.md: https://recyclarr.dev/wiki/sqp-configs/
 
+watch:
+  - includes
+
+# TEST 2026-12-20: built-in ReadTheDocs theme with a dark stylesheet.
+# The Material theme config is kept below, commented out, to switch back.
 theme:
-  name: material
-#  custom_dir: overrides
-  features:
-    - navigation.instant
-    - navigation.tabs
-    - navigation.top
-    - content.code.copy
-    - content.action.edit
-    - content.action.view
-  language: en
-  palette:
-    - media: "(prefers-color-scheme: dark)"
-      primary: deep purple
-      accent: deep orange
-      scheme: slate
-      toggle:
-        icon: material/weather-sunny
-        name: Switch to light mode
-    - media: "(prefers-color-scheme: light)"
-      primary: indigo
-      accent: deep orange
-      scheme: default
-      toggle:
-        icon: material/weather-night
-        name: Switch to dark mode
-  font:
-    text: "San Francisco"
-    code: "Source Code Pro"
-  favicon: img/eye2.png
-  logo: img/homelab.gif
+  name: readthedocs
+  highlightjs: false
+  navigation_depth: 3
+  collapse_navigation: false
+
+extra_css:
+  - css/rtd-dark.css
+
+#theme:
+#  name: material
+##  custom_dir: overrides
+#  features:
+#    - navigation.instant
+#    - navigation.tabs
+#    - navigation.top
+#    - content.code.copy
+#    - content.action.edit
+#    - content.action.view
+#  language: en
+#  palette:
+#    - media: "(prefers-color-scheme: dark)"
+#      primary: deep purple
+#      accent: deep orange
+#      scheme: slate
+#      toggle:
+#        icon: material/weather-sunny
+#        name: Switch to light mode
+#    - media: "(prefers-color-scheme: light)"
+#      primary: indigo
+#      accent: deep orange
+#      scheme: default
+#      toggle:
+#        icon: material/weather-night
+#        name: Switch to dark mode
+#  font:
+#    text: "San Francisco"
+#    code: "Source Code Pro"
+#  favicon: img/eye2.png
+#  logo: img/homelab.gif

@@ -1,4 +1,4 @@
-# Setting Up Dynamic DNS with `curl` requests
+# Dynamic DNS with `curl` requests
 
 !!! note
     In this guide, we will be setting up a Bash script on a server to fetch your IP via the Cloudflare `/cdn-cgi/trace` endpoint, and then using the result in another `curl` request to the Cloudflare API to update your DNS Record(s).
@@ -52,7 +52,7 @@ a) In the Dashboard, return to your Home page. Click into the Zone you wish to c
 
 b) At the lower-right of the Overview page, locate the Zone ID, and copy it to a safe place.
 
-![Zone ID](../img/zone-id.png)
+![Zone ID](../../img/zone-id.png)
 
 ## Step 3: Create a DNS Record
 
@@ -68,7 +68,7 @@ b) Create a new DNS Record.
 * IPv4 Address: 192.0.2.1
 * Save
 
-![](../img/cf-ddns-dns-rec.png)
+![](../../img/cf-ddns-dns-rec.png)
 
 ## Step 4: Retrieve DNS Record ID via API
 
@@ -97,7 +97,7 @@ c) Once you have the formatted command, copy+paste it to a Terminal and run it.
 
 d) Run a search for the DNS Record name you created:
 
-![](../img/cf-ddns-json-vscode.png)
+![](../../img/cf-ddns-json-vscode.png)
 
 Note the `id` field. Copy this to your document for later usage.
 
