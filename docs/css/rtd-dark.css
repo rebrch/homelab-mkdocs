@@ -147,3 +147,19 @@ details:not([open]) > summary { margin-bottom: 0; }
 /* Sidebar footer bar: keep the repo link, hide the Previous/Next links */
 .rst-versions .rst-current-version > span:not(:first-child) { display: none; }
 .rst-versions .rst-current-version { text-align: center; }
+
+/* Code inside admonitions: the theme's theme_extra.css gives it a 70%-white
+   background with dark text; match the rest of the page instead. */
+.rst-content .admonition code { background: #2b2f3a; color: #f0c674; border-color: #3a3f4b; }
+.rst-content .admonition pre, .rst-content .admonition .highlight { background: #0d1117; border-color: #3a3f4b; }
+.rst-content .admonition pre code { background: transparent; color: #e6edf3; border: 0; }
+
+/* Hover, deeper nav levels and other states the theme leaves light */
+.wy-menu-vertical li.current > a:hover, .wy-menu-vertical li.on a:hover { background: #343947; color: #fff; }
+.wy-menu-vertical li.toctree-l3.current > a, .wy-menu-vertical li.toctree-l3.current li.toctree-l4 > a,
+.wy-menu-vertical li.toctree-l2.current li.toctree-l3 > a { background: #23262d; color: #c8ccd4; }
+.wy-menu-vertical li.toctree-l2 a:hover, .wy-menu-vertical li.toctree-l3 a:hover { background: #343947; color: #fff; }
+.wy-menu-vertical .current-section p { background: #1e2127; color: #e6e8ec; }
+.btn-neutral:hover { background: #343947 !important; }
+.rst-content kbd, .rst-content .kbd { background: #2b2f3a !important; color: #e6e8ec; border-color: #4a5060 !important; box-shadow: 0 2px 0 #3a3f4b !important; }
+::selection { background: #3b5b8a; color: #fff; }
