@@ -2,22 +2,28 @@
 
 We welcome any and all contributions to the Homelab Community guides.
 
-- Make suggestions or report problems via [GitHub issues](https://github.com/HomelabCommunity/guides/issues)
-- Contribute guides or give feedback on [open pull requests](https://github.com/HomelabCommunity/guides/pulls)
+- Make suggestions or report problems via [GitHub issues](https://github.com/rebrch/homelab-mkdocs/issues)
+- Contribute guides or give feedback on [open pull requests](https://github.com/rebrch/homelab-mkdocs/pulls)
 - Ask questions on [Discord](https://discord.gg/homelab)
 
 ## How to Contribute
 
 - All changes to this website are managed through GitHub pull requests, so you'll need a [GitHub account](https://github.com/) to contribute.
-- You can suggest an edit directly via the `Edit this Page` button at the bottom of each page.
-- To create a new page, you can use the [GitHub browser interface](https://github.com/HomelabCommunity/guides); the content is in  `docs`.
-  - Please read about [the navbar and sidebars](#navbar-and-sidebars) before creating a new page.
-- If you want to clone the repository and work locally, you may want to check out the [Docusaurus documentation](https://docusaurus.io/docs/installation).  
-You can use `npm start` to run a local development build. This is especially useful when you're working with changes that involve links or sidebars.
+- You can suggest an edit directly via the edit button at the top of each page.
+- To create a new page, you can use the [GitHub browser interface](https://github.com/rebrch/homelab-mkdocs); the content is in `docs`.
+    - Please read about [the navigation](#navigation) before creating a new page.
+- If you want to clone the repository and work locally, this site is built with [MkDocs](https://www.mkdocs.org/) and [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/):
 
-### Navbar and Sidebars
+```bash
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+.venv/bin/mkdocs serve
+```
 
-- The navbar is defined in `docusaurus.config.js`. Any changes require manual configuration.
-  - [How to edit the navbar](https://docusaurus.io/docs/api/themes/configuration#navbar)
-- The sidebars are defined in `sidebars.js`.
-  - [How to edit the sidebar](https://docusaurus.io/docs/sidebar)
+`mkdocs serve` runs a local preview at <http://127.0.0.1:8000> that reloads as you edit. This is especially useful when you're working with changes that involve links or navigation.
+
+### Navigation
+
+- The navigation is defined in the `nav` section of `mkdocs.yml`. A new page doesn't appear in the menu until it's added there.
+    - [How to configure navigation](https://www.mkdocs.org/user-guide/writing-your-docs/#configure-pages-and-navigation)
+- Put pages in a folder for their topic under `docs/` (for example `docs/Automation/Docker/`) and images in `docs/img/`.

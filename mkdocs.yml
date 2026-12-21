@@ -1,4 +1,8 @@
 site_name: Homelab Guides
+site_url: https://docs.homelab.place/
+repo_url: https://github.com/rebrch/homelab-mkdocs
+repo_name: rebrch/homelab-mkdocs
+edit_uri: edit/main/docs/
 markdown_extensions:
   - attr_list
   - admonition
@@ -31,10 +35,17 @@ nav:
     - community/contributing.md
     - community/car_thing.md
     - community/culture_guide.md
+  - Automation & Orchestration:
+    - Automation/index.md
+    - Docker:
+      - Automation/Docker/compose.md
+    - Terraform:
+      - Automation/Terraform/encrypting-secrets-with-sops.md
   - Cloudflare:
     - Cloudflare/Cloudflare Guides.md
     - Cloudflare/ddns-with-curl.md
-#  - Hardware:
+  - Hardware:
+    - Hardware/Memory/dimm-types.md
 #    - Hardware/Raid Card Flashing.md
 
 
