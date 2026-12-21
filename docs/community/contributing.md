@@ -27,3 +27,13 @@ python3 -m venv .venv
 - The navigation is defined in the `nav` section of `mkdocs.yml`. A new page doesn't appear in the menu until it's added there.
     - [How to configure navigation](https://www.mkdocs.org/user-guide/writing-your-docs/#configure-pages-and-navigation)
 - Put pages in a folder for their topic under `docs/` (for example `docs/Automation/Docker/`) and images in `docs/img/`.
+
+### Sections
+
+Each top-level section has an introduction page at `docs/<Section>/index.md` with the same layout: a title, a short description, and a `## Guides` list. Sections without guides show a shared "Coming soon" note, kept in `includes/coming-soon.md` and pulled in with:
+
+```text
+;--8<-- "coming-soon.md"
+```
+
+When you add the first guide to a section, replace that line with a link to your guide. To add a new section, copy an existing `index.md` and add it to `nav` in `mkdocs.yml`.

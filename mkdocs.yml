@@ -17,7 +17,9 @@ markdown_extensions:
       guess_lang: true
   - pymdownx.keys
   - pymdownx.mark
-  - pymdownx.snippets
+  - pymdownx.snippets:
+      base_path: [includes]
+      check_paths: true
   - pymdownx.tabbed
   - pymdownx.tilde
   - pymdownx.superfences
@@ -28,9 +30,8 @@ markdown_extensions:
 #      toc_depth: 5
 
 nav:
-  - Welcome:
-    - index.md
   - Community:
+    - Welcome: index.md
     - community/community_info.md
     - community/contributing.md
     - community/car_thing.md
@@ -45,9 +46,19 @@ nav:
     - Cloudflare/Cloudflare Guides.md
     - Cloudflare/ddns-with-curl.md
   - Hardware:
+    - Hardware/index.md
     - Hardware/Memory/dimm-types.md
 #    - Hardware/Raid Card Flashing.md
-
+  - Monitoring:
+    - Monitoring/index.md
+  - Networking:
+    - Networking/index.md
+  - Security:
+    - Security/index.md
+  - Storage:
+    - Storage/index.md
+  - Virtualization:
+    - Virtualization/index.md
 
 plugins:
 #  - include-markdown:
@@ -109,6 +120,9 @@ plugins:
         # Recyclarr redirects
         #Recyclarr/recyclarr-configs.md: https://recyclarr.dev/wiki/guide-configs/
         #Recyclarr/recyclarr-configs-sqp.md: https://recyclarr.dev/wiki/sqp-configs/
+
+watch:
+  - includes
 
 theme:
   name: material
